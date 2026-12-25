@@ -1,0 +1,53 @@
+/* DSIT 공통: 모든 페이지의 상단 메뉴, 하단, 전화·카카오톡 버튼 */
+.gh,.gf,.gfloat{--gh-kr:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-family:var(--gh-kr);box-sizing:border-box;line-height:1.65;word-break:keep-all;letter-spacing:0}
+.gh *,.gf *,.gfloat *{box-sizing:border-box}
+.gh a,.gf a,a.gfloat{text-decoration:none}
+.gw{width:100%;max-width:1200px;margin:0 auto;padding:0 28px}
+.gh{position:sticky;top:env(safe-area-inset-top,0px);z-index:60;background:rgba(7,17,42,.94);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.08);color:#fff}
+.gh .gw{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.gh-logo{display:flex;align-items:center;gap:12px;flex:none;color:#fff;font-size:18px;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
+.gh-logo img{display:block;height:30px;width:auto}
+.gh-nav{display:flex;gap:26px;white-space:nowrap}
+.gh-nav a{padding:8px 0;border-bottom:2px solid transparent;color:rgba(255,255,255,.82);font-size:15px;font-weight:500;transition:color .2s}
+.gh-nav a:hover{color:#27C4E8}
+.gh-nav a[aria-current]{color:#fff;border-bottom-color:#27C4E8}
+.gh-side{display:flex;align-items:center;gap:10px;flex:none}
+.gh-as,.gh-kakao{display:inline-flex;align-items:center;height:44px;padding:0 18px;border-radius:999px;font-size:14px;font-weight:600;white-space:nowrap}
+.gh-as{border:1px solid rgba(242,154,47,.6);background:rgba(242,154,47,.08);color:#FFC77F}
+.gh-as:hover{background:rgba(242,154,47,.18)}
+.gh-kakao{border:1px solid rgba(255,255,255,.28);color:#fff}
+.gh-kakao:hover{background:rgba(255,255,255,.1)}
+.gh-menu{display:none;width:44px;height:44px;place-items:center;border:1px solid rgba(255,255,255,.2);border-radius:12px;background:transparent;color:#fff;cursor:pointer}
+.gh-m{display:none;padding:6px 28px 18px;border-top:1px solid rgba(255,255,255,.08)}
+.gh-m a{display:block;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.07);color:rgba(255,255,255,.88);font-size:16px;font-weight:500}
+.gh-m a:last-child{border-bottom:0}
+.gh :focus-visible,.gf :focus-visible,.gfloat:focus-visible{outline:2px solid #27C4E8;outline-offset:3px;border-radius:6px}
+
+footer.gf{display:block;margin:0;padding:52px 0 60px;background:#07112A;color:rgba(255,255,255,.62);font-size:13.5px;text-align:left}
+.gf .gw{display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px}
+.gf img{display:block;height:32px;width:auto;margin-bottom:18px}
+.gf p{margin:4px 0;font-size:13.5px;color:inherit}
+.gf a{color:rgba(255,255,255,.88)}
+.gf a:hover{color:#27C4E8}
+.gf-links{display:flex;flex-wrap:wrap;gap:0 18px;margin-top:12px}
+.gf-links a{padding:7px 0}
+.gf-side{text-align:right}
+.gf .gf-tel{display:block;margin:2px 0;color:#fff;font-size:26px;font-weight:700;letter-spacing:-.02em}
+@media (max-width:760px){.gf-side{text-align:left}}
+
+.gfloat{position:fixed;right:22px;z-index:55;display:flex;align-items:center;box-shadow:0 12px 30px -10px rgba(0,0,0,.45)}
+.gfloat-k{bottom:calc(22px + env(safe-area-inset-bottom,0px));gap:10px;height:56px;padding:0 20px 0 12px;border-radius:999px;background:#FEE500;color:#191600;font-size:14px;font-weight:700}
+.gfloat-k span{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#191600;color:#FEE500}
+.gfloat-c{display:none;bottom:calc(88px + env(safe-area-inset-bottom,0px));justify-content:center;width:56px;height:56px;border-radius:50%;background:#27C4E8;color:#07112A}
+@media (max-width:1180px){.gh-kakao{display:none}}
+@media (max-width:1040px){
+  .gh-nav{display:none}.gh-menu{display:grid}.gh-m.open{display:block}
+  .gfloat-c{display:flex}
+}
+@media (max-width:600px){
+  .gw{padding:0 20px}.gh-m{padding:6px 20px 18px}
+  .gh-logo span{display:none}.gh-as{height:40px;padding:0 15px}
+  .gfloat{right:14px}.gfloat-k{bottom:calc(16px + env(safe-area-inset-bottom,0px));width:52px;height:52px;padding:0;justify-content:center}.gfloat-k em{display:none}
+  .gfloat-c{bottom:calc(76px + env(safe-area-inset-bottom,0px));width:52px;height:52px}
+}
+.gf .nw{white-space:nowrap}

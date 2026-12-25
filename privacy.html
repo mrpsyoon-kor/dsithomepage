@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="canonical" href="https://www.dsit1.com/privacy.html">
 <title>개인정보 처리방침 | 디에스아이티</title>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -11,10 +12,6 @@
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0A1430;--surface:#101D3F;--ink:#E8EEF7;--muted:#9DAAC2;--line:#22335C;--cyan-ink:#5ED3EF}}
 *,*::before,*::after{box-sizing:inherit}
 body{margin:0;font-family:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;word-break:keep-all}
-header{background:var(--navy);color:#fff}
-header .in{max-width:820px;margin:0 auto;padding:18px 24px;display:flex;justify-content:space-between;align-items:center}
-header a{color:rgba(255,255,255,.8);font-size:14px;text-decoration:none}
-header a:hover{color:var(--cyan)}
 main{max-width:820px;margin:0 auto;padding:40px 24px 80px}
 h1{font-size:28px;margin:0 0 8px;letter-spacing:-.02em}
 .lead{color:var(--muted);margin:0 0 32px}
@@ -25,9 +22,21 @@ p{margin:0}
 ul{margin:0;padding-left:20px}
 .date{margin-top:28px;font-size:13.5px;color:var(--muted)}
 </style>
+<link rel="stylesheet" href="common.css">
 </head>
 <body>
-<header><div class="in"><strong>디에스아이티</strong><a href="index.html">← 홈으로</a></div></header>
+<header class="gh">
+  <div class="gw">
+    <a href="index.html" class="gh-logo" aria-label="디에스아이티 홈"><img src="images/logo.webp" alt="DSIT" width="600" height="176"><span>디에스아이티</span></a>
+    <nav class="gh-nav" aria-label="주 메뉴"><a href="index.html#about">회사소개</a><a href="index.html#business">사업영역</a><a href="how-it-works.html">기술력</a><a href="products.html">렌탈상품</a><a href="index.html#simulator">견적계산</a><a href="index.html#support">고객지원</a><a href="index.html#contact">상담문의</a></nav>
+    <div class="gh-side">
+      <a href="index.html?as=#contact" class="gh-as">A/S 접수</a>
+      <a href="https://pf.kakao.com/_JNeyT" class="gh-kakao" target="_blank" rel="noopener">카카오톡 상담</a>
+      <button type="button" class="gh-menu" aria-label="메뉴 열기" aria-expanded="false" aria-controls="gh-m"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <nav class="gh-m" id="gh-m" aria-label="모바일 메뉴"><a href="index.html#about">회사소개</a><a href="index.html#business">사업영역</a><a href="how-it-works.html">기술력</a><a href="products.html">렌탈상품</a><a href="index.html#simulator">견적계산</a><a href="index.html#support">고객지원</a><a href="index.html#contact">상담문의</a></nav>
+</header>
 <main>
   <h1>개인정보 처리방침</h1>
   <p class="lead">DSIT(디에스아이티)는 홈페이지 상담 신청 시 수집하는 개인정보를 아래와 같이 처리합니다.</p>
@@ -61,11 +70,31 @@ ul{margin:0;padding-left:20px}
     <ul>
       <li>개인정보 보호책임자: 김상현 (대표)</li>
       <li>상호: DSIT(디에스아이티) · 사업자등록번호 456-23-01701</li>
-      <li>주소: 경상남도 진주시 충무공동69-3 윙스타워B동 1410호</li>
+      <li>주소: 경상남도 진주시 충무공동 69-3 윙스타워 B동 1410호</li>
       <li>연락처: 055-920-5551 · dsit2024@naver.com</li>
     </ul></section>
 
   <p class="date">시행일: 2026년 10월 1일</p>
 </main>
+<footer class="gf">
+  <div class="gw">
+    <div>
+      <img src="images/logo.webp" alt="디에스아이티 로고" width="600" height="176">
+      <p>상호 DSIT(디에스아이티) | 대표 김상현 | <span class="nw">사업자등록번호 456-23-01701</span></p>
+      <p>주소 경상남도 진주시 충무공동 69-3 윙스타워 B동 1410호</p>
+      <p>이메일 dsit2024@naver.com</p>
+      <div class="gf-links"><a href="privacy.html"><strong>개인정보 처리방침</strong></a><a href="products.html">렌탈 상품</a><a href="showroom.html">사무실에 놓아보기</a><a href="guide.html">복합기 임대 가이드</a><a href="how-it-works.html">복합기 작동 원리</a><a href="help.html">복합기 도움말</a></div>
+      <p style="margin-top:14px">© <span id="yr">2026</span> DSIT. All rights reserved.</p>
+    </div>
+    <div class="gf-side">
+      <p>상담·A/S 접수, 평일 09:00 – 18:00</p>
+      <a href="tel:0559205551" class="gf-tel" data-track="call">055-920-5551</a>
+      <p>진주·사천 중심, 경남 전 지역</p>
+    </div>
+  </div>
+</footer>
+<a href="tel:0559205551" class="gfloat gfloat-c" aria-label="전화 상담 055-920-5551" data-track="call"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+<a href="https://pf.kakao.com/_JNeyT" class="gfloat gfloat-k" aria-label="카카오톡 상담" target="_blank" rel="noopener"><span>K</span><em style="font-style:normal">카카오톡 상담</em></a>
+<script src="common.js"></script>
 </body>
 </html>

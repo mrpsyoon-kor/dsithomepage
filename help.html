@@ -1,20 +1,13 @@
 <!DOCTYPE html>
-<!--
-  ============================================================
-  사용 안내 (이 블록은 화면에 보이지 않습니다)
-  1) 회사명(디에스아이티) · 기술문의 · 회계문의 번호 · 원격지원 링크 · 로고는 이미 반영되어 있습니다.
-     아래 [ ] 로 표시된 나머지 항목만 채워주세요.
-     - [복합기 모델명]      : 임대해주신 복합기 모델명 (예: Apeos C2560)
-  2) 다 고치신 뒤 파일을 그대로 저장 → 고객 PC 바탕화면에 복사
-     → 바탕화면에서 우클릭 [바로가기 만들기] 로 아이콘 배치하시면 됩니다.
-  3) 인터넷 연결 없이도 완전히 동작하도록 만들어졌습니다 (로고 이미지 포함, 외부 파일 의존 없음).
-  ============================================================
--->
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DSIT 복합기 간편 매뉴얼</title>
+<title>복합기 자가진단 도움말 | 용지 걸림·스캔 오류·인쇄 안 됨 해결 - DSIT</title>
+<meta name="description" content="용지 걸림, 스캔 오류, 줄무늬, 인쇄 안 됨. 복합기에서 자주 생기는 증상을 직접 해결하는 방법을 순서대로 안내합니다. 진주 복합기 임대·A/S DSIT.">
+<link rel="canonical" href="https://www.dsit1.com/help.html">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#F1F3F7;
@@ -375,9 +368,28 @@
     color:var(--ink-faint);
     letter-spacing:.01em;
   }
+
+  /* 홈페이지 공통 메뉴와 함께 쓰기 */
+  body{padding:0;word-break:keep-all}
+  .search svg{top:24px;transform:translateY(-50%)}
+  body>.wrap{padding:28px 16px 64px;max-width:752px}
+  .code-btn{scroll-margin-top:96px}
 </style>
+<link rel="stylesheet" href="common.css">
 </head>
 <body>
+<header class="gh">
+  <div class="gw">
+    <a href="index.html" class="gh-logo" aria-label="디에스아이티 홈"><img src="images/logo.webp" alt="DSIT" width="600" height="176"><span>디에스아이티</span></a>
+    <nav class="gh-nav" aria-label="주 메뉴"><a href="index.html#about">회사소개</a><a href="index.html#business">사업영역</a><a href="how-it-works.html">기술력</a><a href="products.html">렌탈상품</a><a href="index.html#simulator">견적계산</a><a href="index.html#support" aria-current="page">고객지원</a><a href="index.html#contact">상담문의</a></nav>
+    <div class="gh-side">
+      <a href="index.html?as=#contact" class="gh-as">A/S 접수</a>
+      <a href="https://pf.kakao.com/_JNeyT" class="gh-kakao" target="_blank" rel="noopener">카카오톡 상담</a>
+      <button type="button" class="gh-menu" aria-label="메뉴 열기" aria-expanded="false" aria-controls="gh-m"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <nav class="gh-m" id="gh-m" aria-label="모바일 메뉴"><a href="index.html#about">회사소개</a><a href="index.html#business">사업영역</a><a href="how-it-works.html">기술력</a><a href="products.html">렌탈상품</a><a href="index.html#simulator">견적계산</a><a href="index.html#support" aria-current="page">고객지원</a><a href="index.html#contact">상담문의</a></nav>
+</header>
 <div class="wrap">
 
   <div class="panel">
@@ -538,7 +550,7 @@
     <div class="branch">
       <h3>드라이버 셀프 설치 방법</h3>
       <ol class="steps">
-        <li><span class="num">1</span><div><b>제조사 사이트에서 드라이버 재다운로드</b><span class="detail"><a href="https://support-fb.fujifilm.com/setupSupport.do?cid=6&ctry_code=KR&lang_code=ko" target="_blank" rel="noopener" style="color:var(--c-conn);font-weight:700;">후지제록스(FUJIFILM Business Innovation) 드라이버 지원 페이지 바로가기</a><br><span class="path">[복합기 모델명]</span>을 검색해 드라이버를 다운 받을 수 있습니다.</span></div></li>
+        <li><span class="num">1</span><div><b>제조사 사이트에서 드라이버 재다운로드</b><span class="detail"><a href="https://support-fb.fujifilm.com/setupSupport.do?cid=6&ctry_code=KR&lang_code=ko" target="_blank" rel="noopener" style="color:var(--c-conn);font-weight:700;">후지제록스(FUJIFILM Business Innovation) 드라이버 지원 페이지 바로가기</a><br><b>사용 중인 복합기 모델명</b>을 검색해 드라이버를 다운 받을 수 있습니다.</span></div></li>
         <li><span class="num">2</span><div><b>설치 파일 실행 → 연결 방식 선택</b><span class="detail">무선 또는 유선(이더넷) 중 실제 연결 방식을 선택하면, 같은 네트워크에 있는 복합기를 자동으로 찾아 설치를 진행합니다.</span></div></li>
         <li><span class="num">3</span><div><b>셀프 설치가 어렵다면 원격지원을 요청하세요</b><span class="detail">설치 과정이 어려울 경우 원격지원을 통해 저희가 설치를 도와드립니다.</span></div></li>
       </ol>
@@ -559,7 +571,7 @@
     </div>
     <p class="sub">자주 있는 몇 가지 상황입니다.</p>
     <ol class="steps">
-      <li><span class="num">1</span><div><b>특정 프로그램에서만 인쇄가 안 될 때</b><span class="detail">그 프로그램의 인쇄 대화상자에서 프린터 이름이 <span class="path">[복합기 모델명]</span>으로 정확히 선택되어 있는지 확인하세요. 다른 프린터가 "기본 프린터"로 설정돼 있을 수 있습니다.</span></div></li>
+      <li><span class="num">1</span><div><b>특정 프로그램에서만 인쇄가 안 될 때</b><span class="detail">그 프로그램의 인쇄 대화상자에서 프린터 이름이 <b>사용 중인 복합기 모델명</b>으로 정확히 선택되어 있는지 확인하세요. 다른 프린터가 "기본 프린터"로 설정돼 있을 수 있습니다.</span></div></li>
       <li><span class="num">2</span><div><b>ADF(자동급지) 스캔 시 소음이 날 때</b><span class="detail">가벼운 소음은 내부 먼지나 이물질 때문일 수 있으나, 소음이 심하거나 지속되면 롤러 마모일 수 있어 엔지니어 확인이 필요합니다.</span></div></li>
       <li><span class="num">3</span><div><b>위 항목에 없는 문제</b><span class="detail">증상, 화면에 뜬 오류 메시지(사진)와 함께 아래 연락처로 문의해주시면 빠르게 도와드립니다.</span></div></li>
     </ol>
@@ -572,13 +584,8 @@
     <div class="info-rows">
       <div class="info-row">
         <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
-        <span class="info-label">기술문의</span>
-        <a class="info-num" href="tel:010-9477-6011">010-9477-6011</a>
-      </div>
-      <div class="info-row">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="9" y2="10"/><line x1="12" y1="10" x2="13" y2="10"/><line x1="16" y1="10" x2="17" y2="10"/><line x1="8" y1="14" x2="9" y2="14"/><line x1="12" y1="14" x2="13" y2="14"/><line x1="16" y1="14" x2="17" y2="14"/><line x1="8" y1="18" x2="13" y2="18"/></svg></div>
-        <span class="info-label">회계문의</span>
-        <a class="info-num" href="tel:010-2181-3178">010-2181-3178</a>
+        <span class="info-label">기술·회계 문의</span>
+        <a class="info-num" href="tel:0559205551">055-920-5551</a>
       </div>
     </div>
     <a class="remote-cta" href="http://helpu.kr/dgkjs2004" target="_blank" rel="noopener">
@@ -595,6 +602,26 @@
 
 </div>
 
+<footer class="gf">
+  <div class="gw">
+    <div>
+      <img src="images/logo.webp" alt="디에스아이티 로고" width="600" height="176">
+      <p>상호 DSIT(디에스아이티) | 대표 김상현 | <span class="nw">사업자등록번호 456-23-01701</span></p>
+      <p>주소 경상남도 진주시 충무공동 69-3 윙스타워 B동 1410호</p>
+      <p>이메일 dsit2024@naver.com</p>
+      <div class="gf-links"><a href="privacy.html"><strong>개인정보 처리방침</strong></a><a href="products.html">렌탈 상품</a><a href="showroom.html">사무실에 놓아보기</a><a href="guide.html">복합기 임대 가이드</a><a href="how-it-works.html">복합기 작동 원리</a><a href="help.html">복합기 도움말</a></div>
+      <p style="margin-top:14px">© <span id="yr">2026</span> DSIT. All rights reserved.</p>
+    </div>
+    <div class="gf-side">
+      <p>상담·A/S 접수, 평일 09:00 – 18:00</p>
+      <a href="tel:0559205551" class="gf-tel" data-track="call">055-920-5551</a>
+      <p>진주·사천 중심, 경남 전 지역</p>
+    </div>
+  </div>
+</footer>
+<a href="tel:0559205551" class="gfloat gfloat-c" aria-label="전화 상담 055-920-5551" data-track="call"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+<a href="https://pf.kakao.com/_JNeyT" class="gfloat gfloat-k" aria-label="카카오톡 상담" target="_blank" rel="noopener"><span>K</span><em style="font-style:normal">카카오톡 상담</em></a>
+<script src="common.js"></script>
 <script>
   var buttons = document.querySelectorAll('.code-btn');
   var cards = document.querySelectorAll('.card');
